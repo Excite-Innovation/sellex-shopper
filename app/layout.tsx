@@ -83,18 +83,18 @@ export default function RootLayout({ children }: RootLayoutProps) {
       </head>
 
       <body>
-        {/* Google Analytics */}
+        {/* Google Tag Manager */}
         <Script
-          src="https://www.googletagmanager.com/gtag/js?id=G-L40XS5KNBN"
+          src="https://www.googletagmanager.com/gtm.js?id=GTM-TMQ3DJ25"
           strategy="afterInteractive"
         />
-        <Script id="google-analytics" strategy="afterInteractive">
+        <Script id="google-tag-manager" strategy="afterInteractive">
           {`
             window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            window.gtag = gtag;
-            gtag('js', new Date());
-            gtag('config', 'G-L40XS5KNBN');
+            window.dataLayer.push({
+              'gtm.start': new Date().getTime(),
+              event: 'gtm.js'
+            });
           `}
         </Script>
 
