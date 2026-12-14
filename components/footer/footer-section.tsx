@@ -113,9 +113,7 @@ export function Footer() {
 
       <div className="pt-4 border-t border-border text-muted-foreground">
         <p className="text-xs text-center">
-          © 2010 - {getCurrentYear()} Paul Mbingu and/or Excite! Innovation
-          Limited. All rights reserved. All other trademarks, service marks, and
-          company names are the property of their respective owners.{" "}
+          © 2010–{getCurrentYear()}{" "}
           <Link
             href="https://www.linkedin.com/company/exciteinnovation"
             target="_blank"
@@ -124,54 +122,13 @@ export function Footer() {
           >
             Excite! Innovation Limited
           </Link>{" "}
-          is a Premier Digital Product Innovation Company that specializes in
-          UIUX Research, Design & Software Engineering. Sellex Commerce is an
-          intellectual property designed & built by{" "}
-          <Link
-            href="https://www.linkedin.com/in/paulxmbingu/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="font-semibold transition-colors hover:text-foreground"
-          >
-            Paul Mbingu
-          </Link>{" "}
-          for Excite! Innovation Limited. Special thanks to{" "}
-          <Link
-            href="https://www.linkedin.com/in/denil-anyonyi/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="font-semibold transition-colors hover:text-foreground"
-          >
-            Denil Anyonyi
-          </Link>
-          ,{" "}
-          <Link
-            href="https://www.linkedin.com/in/adamswonder/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="font-semibold transition-colors hover:text-foreground"
-          >
-            Wonder Adams
-          </Link>
-          ,{" "}
-          <Link
-            href="https://www.linkedin.com/in/pauline-wanjiku-669500205/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="font-semibold transition-colors hover:text-foreground"
-          >
-            Pauline Wanjiru
-          </Link>
-          , and{" "}
-          <Link
-            href="https://www.linkedin.com/in/andrew-muatha-6a61421b9/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="font-semibold transition-colors hover:text-foreground"
-          >
-            Andrew Muatha
-          </Link>
-          .
+          (Kenya), Excite! Innovation Incorporated (Delaware, USA), and their
+          affiliates. All rights reserved.
+          {" "}Sellex Commerce is a proprietary digital commerce platform developed
+          by Excite! Innovation and operated through Sellex Commerce Ltd (Kenya)
+          and Sellex Commerce Inc. (Delaware, USA). All intellectual property
+          rights are reserved. All third-party trademarks, service marks, and
+          trade names remain the property of their respective owners.
         </p>
       </div>
     </div>
