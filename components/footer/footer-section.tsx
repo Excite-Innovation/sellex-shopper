@@ -7,6 +7,8 @@ import {
   FaXTwitter,
   FaInstagram,
   FaLinkedin,
+  FaThreads,
+  FaSnapchat,
   FaWhatsapp,
   FaTiktok,
   FaYoutube,
@@ -38,6 +40,8 @@ const socialLinks = {
   twitter: "https://x.com/SellexCommerce",
   instagram: "https://www.instagram.com/SellexCommerce/",
   linkedin: "https://www.linkedin.com/company/SellexCommerce",
+  threads: "https://www.threads.com/@sellexcommerce",
+  snapchat: "https://www.snapchat.com/@sellexcommerce",
   whatsapp: "https://www.whatsapp.com/channel/0029Vb9IjWmIN9ilVu6pPF1f",
   tiktok: "https://www.tiktok.com/@SellexCommerce",
   youtube: "https://www.youtube.com/@SellexCommerce",
@@ -92,6 +96,18 @@ export function Footer() {
           />
 
           <SocialIconButton
+            href={socialLinks.threads}
+            icon={<FaThreads className="text-xl" />}
+            label="Threads icon"
+          />
+
+          <SocialIconButton
+            href={socialLinks.snapchat}
+            icon={<FaSnapchat className="text-xl" />}
+            label="Snapchat icon"
+          />
+
+          <SocialIconButton
             href={socialLinks.whatsapp}
             icon={<FaWhatsapp className="text-xl" />}
             label="WhatsApp icon"
@@ -124,11 +140,15 @@ export function Footer() {
           </Link>{" "}
           (Kenya), Excite! Innovation Incorporated (Delaware, USA), and their
           affiliates. All rights reserved.
-          {" "}Sellex Commerce is a proprietary digital commerce platform developed
-          by Excite! Innovation and operated through Sellex Commerce Ltd (Kenya)
-          and Sellex Commerce Inc. (Delaware, USA). All intellectual property
-          rights are reserved. All third-party trademarks, service marks, and
-          trade names remain the property of their respective owners.
+          {" "}
+          <strong>Sellex</strong> is a proprietary digital commerce ecosystem
+          developed by Excite! Innovation, comprising <strong>Sellex Commerce,
+          Sellex Shopper, Sellex Admin, Sellex Rider, Sellex Logistics</strong>,
+          and associated products, services, and digital experiences. The
+          ecosystem operates through Sellex Commerce Ltd (Kenya) and Sellex
+          Commerce Inc. (Delaware, USA). All intellectual property rights are
+          reserved. All third-party trademarks, service marks, and trade names
+          remain the property of their respective owners.
         </p>
       </div>
     </div>
