@@ -16,7 +16,6 @@ import {
   GooglePlayButton,
 } from "@/components/app-store/app-store-buttons";
 import Link from "next/link";
-import { Button } from "../ui/button";
 import { getCurrentYear } from "@/lib/utils";
 
 const links = [
@@ -70,43 +69,43 @@ export function Footer() {
         <div className="h-6 flex gap-6 justify-center">
           <SocialIconButton
             href={socialLinks.facebook}
-            icon={<FaFacebook className="text-2xl" />}
+            icon={<FaFacebook className="text-xl" />}
             label="Facebook icon"
           />
 
           <SocialIconButton
             href={socialLinks.twitter}
-            icon={<FaXTwitter className="text-2xl" />}
+            icon={<FaXTwitter className="text-xl" />}
             label="X icon"
           />
 
           <SocialIconButton
             href={socialLinks.instagram}
-            icon={<FaInstagram className="text-2xl" />}
+            icon={<FaInstagram className="text-xl" />}
             label="Instagram icon"
           />
 
           <SocialIconButton
             href={socialLinks.linkedin}
-            icon={<FaLinkedin className="text-2xl" />}
+            icon={<FaLinkedin className="text-xl" />}
             label="LinkedIn icon"
           />
 
           <SocialIconButton
             href={socialLinks.whatsapp}
-            icon={<FaWhatsapp className="text-2xl" />}
+            icon={<FaWhatsapp className="text-xl" />}
             label="WhatsApp icon"
           />
 
           <SocialIconButton
             href={socialLinks.tiktok}
-            icon={<FaTiktok className="text-2xl" />}
+            icon={<FaTiktok className="text-xl" />}
             label="TikTok icon"
           />
 
           <SocialIconButton
             href={socialLinks.youtube}
-            icon={<FaYoutube className="text-2xl" />}
+            icon={<FaYoutube className="text-xl" />}
             label="YouTube icon"
           />
         </div>
@@ -212,20 +211,15 @@ function SocialIconButton({
   icon,
   label = "social link",
 }: SocialIconButtonProps) {
-  const handleClick = () => {
-    if (!href) return;
-    window.open(href, "_blank", "noopener,noreferrer");
-  };
-
   return (
-    <Button
-      variant="ghost"
-      size="icon"
-      onClick={handleClick}
+    <a
+      href={href}
+      target="_blank"
+      rel="noopener noreferrer"
       aria-label={label}
-      className="w-6 h-6 text-muted-foreground hover:text-foreground hover:cursor-pointer"
+      className="inline-flex size-6 items-center justify-center rounded-md text-muted-foreground transition-colors hover:bg-accent hover:text-foreground"
     >
       {icon}
-    </Button>
+    </a>
   );
 }
