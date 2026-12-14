@@ -3,12 +3,13 @@
 
 import { Logo } from "@/components/logo";
 import {
-  FaDribbble,
+  FaFacebook,
+  FaXTwitter,
   FaInstagram,
   FaLinkedin,
-  FaGithub,
+  FaWhatsapp,
+  FaTiktok,
   FaYoutube,
-  FaXTwitter,
 } from "react-icons/fa6";
 import {
   AppStoreButton,
@@ -34,12 +35,13 @@ const links = [
 ];
 
 const socialLinks = {
-  dribbble: "",
-  instagram: "https://www.instagram.com/excitecompany",
-  linkedin: "https://www.linkedin.com/company/exciteinnovation",
-  github: "https://github.com/Excite-Innovation",
-  youtube: "https://www.youtube.com/@ExciteInnovation",
-  twitter: "https://www.twitter.com/excitecompany",
+  facebook: "https://www.facebook.com/SellexCommerce",
+  twitter: "https://x.com/SellexCommerce",
+  instagram: "https://www.instagram.com/SellexCommerce/",
+  linkedin: "https://www.linkedin.com/company/SellexCommerce",
+  whatsapp: "https://www.whatsapp.com/channel/0029Vb9IjWmIN9ilVu6pPF1f",
+  tiktok: "https://www.tiktok.com/@SellexCommerce",
+  youtube: "https://www.youtube.com/@SellexCommerce",
 };
 
 export function Footer() {
@@ -67,9 +69,15 @@ export function Footer() {
         {/* Social links */}
         <div className="h-6 flex gap-6 justify-center">
           <SocialIconButton
-            href={socialLinks.dribbble}
-            icon={<FaDribbble className="text-2xl" />}
-            label="Dribbble icon"
+            href={socialLinks.facebook}
+            icon={<FaFacebook className="text-2xl" />}
+            label="Facebook icon"
+          />
+
+          <SocialIconButton
+            href={socialLinks.twitter}
+            icon={<FaXTwitter className="text-2xl" />}
+            label="X icon"
           />
 
           <SocialIconButton
@@ -85,21 +93,21 @@ export function Footer() {
           />
 
           <SocialIconButton
-            href={socialLinks.github}
-            icon={<FaGithub className="text-2xl" />}
-            label="GitHub icon"
+            href={socialLinks.whatsapp}
+            icon={<FaWhatsapp className="text-2xl" />}
+            label="WhatsApp icon"
+          />
+
+          <SocialIconButton
+            href={socialLinks.tiktok}
+            icon={<FaTiktok className="text-2xl" />}
+            label="TikTok icon"
           />
 
           <SocialIconButton
             href={socialLinks.youtube}
             icon={<FaYoutube className="text-2xl" />}
             label="YouTube icon"
-          />
-
-          <SocialIconButton
-            href={socialLinks.twitter}
-            icon={<FaXTwitter className="text-2xl" />}
-            label="Twitter icon"
           />
         </div>
       </div>
