@@ -22,7 +22,7 @@ export const metadata: Metadata = {
   },
 
   title: {
-    default: "Sellex Shopper - Discover Products and Shop Online",
+    default: "Sellex Shopper",
     template: "%s | Sellex Shopper",
   },
 
@@ -48,7 +48,7 @@ export const metadata: Metadata = {
 
   openGraph: {
     url: "/",
-    title: "Sellex Shopper - Discover Products and Shop Online",
+    title: "Sellex Shopper",
     description:
       "Explore products, discover stores, and enjoy a simple, convenient shopping experience.",
     siteName: "Sellex Shopper",
@@ -67,7 +67,7 @@ export const metadata: Metadata = {
   twitter: {
     card: "summary_large_image",
     site: "@SellexCommerce",
-    title: "Sellex Shopper - Discover Products and Shop Online",
+    title: "Sellex Shopper",
     description:
       "Discover products, explore stores, and enjoy a seamless shopping experience with Sellex Shopper.",
     images: ["/opengraph-image.png"],
