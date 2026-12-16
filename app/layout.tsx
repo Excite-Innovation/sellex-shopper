@@ -15,19 +15,22 @@ type RootLayoutProps = Readonly<{
 
 /* METADATA CONFIGURATION */
 export const metadata: Metadata = {
-  metadataBase: new URL(
-    process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
-  ),
+  metadataBase: new URL("https://sellexbiz.vercel.app"),
+
+  alternates: {
+    canonical: "/",
+  },
 
   title: {
-    default: "Sellex Shopper",
+    default: "Sellex Shopper - Discover Products and Shop Online",
     template: "%s | Sellex Shopper",
   },
 
   description:
-    "Modern e-commerce platform designed to help stores showcase, manage, and sell their products seamlessly.",
+    "Discover products from your favourite stores, explore exciting collections, and enjoy a seamless shopping experience with Sellex Shopper.",
 
   icons: {
+    icon: "/logo.svg",
     apple: [
       {
         url: "/icons/apple-touch-icon.png",
@@ -45,10 +48,11 @@ export const metadata: Metadata = {
 
   openGraph: {
     url: "/",
-    title: "Sellex Shopper",
+    title: "Sellex Shopper - Discover Products and Shop Online",
     description:
-      "Modern e-commerce platform designed to help stores showcase, manage, and sell their products seamlessly.",
+      "Explore products, discover stores, and enjoy a simple, convenient shopping experience.",
     siteName: "Sellex Shopper",
+    locale: "en_US",
     images: [
       {
         url: "/opengraph-image.png",
@@ -62,9 +66,9 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
-    title: "Sellex Shopper",
+    title: "Sellex Shopper - Discover Products and Shop Online",
     description:
-      "Modern e-commerce platform designed to help stores showcase, manage, and sell their products seamlessly.",
+      "Discover products, explore stores, and enjoy a seamless shopping experience with Sellex Shopper.",
     images: ["/opengraph-image.png"],
   },
 };
