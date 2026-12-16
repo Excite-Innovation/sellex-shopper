@@ -58,7 +58,7 @@ export const metadata: Metadata = {
         url: "/opengraph-image.png",
         width: 1248,
         height: 702,
-        alt: "Sellex Shopper",
+        alt: "Sellex Shopper - Discover products and shop online",
       },
     ],
     type: "website",
@@ -66,6 +66,7 @@ export const metadata: Metadata = {
 
   twitter: {
     card: "summary_large_image",
+    site: "@SellexCommerce",
     title: "Sellex Shopper - Discover Products and Shop Online",
     description:
       "Discover products, explore stores, and enjoy a seamless shopping experience with Sellex Shopper.",
@@ -84,6 +85,19 @@ export default function RootLayout({ children }: RootLayoutProps) {
     <html lang="en" className={inter.className} suppressHydrationWarning>
       <head>
         <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "WebSite",
+              name: "Sellex Shopper",
+              url: "https://sellexbiz.vercel.app",
+              description:
+                "Discover products from your favourite stores, explore exciting collections, and enjoy a seamless shopping experience with Sellex Shopper.",
+            }),
+          }}
+        />
       </head>
 
       <body>
