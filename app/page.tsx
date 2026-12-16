@@ -14,6 +14,7 @@ import { Footer } from "@/components/footer/footer-section";
 export default function Home() {
   return (
     <div id="landing-page" className="w-full">
+      <h1 className="sr-only">Shop products from trusted stores on Sellex Shopper</h1>
       <div>
         <div className="hidden md:block"> <Navbar /> </div>
         <div className="block md:hidden"> <NavbarMobile showFilterButton={false} /> </div>
