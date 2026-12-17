@@ -52,7 +52,9 @@ export function Footer() {
     <div className="w-full pb-12 flex flex-col gap-8">
       {/* Brand + app distribution CTA */}
       <div className="pt-4 flex flex-row items-center justify-between gap-4">
-        <Logo />
+        <Link href="/" aria-label="Sellex homepage">
+          <Logo />
+        </Link>
         <MobileAppButtons />
       </div>
 
@@ -129,21 +131,11 @@ export function Footer() {
 
       <div className="pt-4 border-t border-border text-muted-foreground">
         <p className="text-xs text-center">
-          © 2010–{getCurrentYear()}{" "}
-          <Link
-            href="https://www.linkedin.com/company/exciteinnovation"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="font-semibold transition-colors hover:text-foreground"
-          >
-            Excite! Innovation Limited
-          </Link>{" "}
-          (Kenya), Excite! Innovation Incorporated (Delaware, USA), and their
-          affiliates. All rights reserved.
-          {" "}
-          <strong>Sellex</strong> is a proprietary digital commerce ecosystem
-          developed by Excite! Innovation, comprising <strong>Sellex Commerce,
-          Sellex Shopper, Sellex Admin, Sellex Rider, Sellex Logistics</strong>,
+          © {getCurrentYear()} <strong>Sellex Commerce Ltd</strong> and
+          <strong> Sellex Commerce Inc.</strong> All rights reserved. <strong>Sellex</strong>
+          {" "}and <strong>Sellex Commerce</strong> are proprietary digital
+          commerce ecosystems developed and operated by Sellex Commerce,
+          comprising <strong>Sellex Shopper, Sellex Admin, Sellex Logistics</strong>,
           and associated products, services, and digital experiences. The
           ecosystem operates through Sellex Commerce Ltd (Kenya) and Sellex
           Commerce Inc. (Delaware, USA). All intellectual property rights are
