@@ -1,4 +1,5 @@
 import type { Meta, StoryObj } from "@storybook/nextjs-vite";
+import { expect } from "storybook/test";
 
 import { Footer } from "@/components/footer/footer-section";
 
@@ -20,4 +21,9 @@ export const Default: Story = {
       <Footer />
     </div>
   ),
+  play: async ({ canvas }) => {
+    await expect(
+      canvas.getByRole("link", { name: "Sellex homepage" }),
+    ).toHaveAttribute("href", "/");
+  },
 };
