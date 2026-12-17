@@ -30,7 +30,7 @@ export const metadata: Metadata = {
     "Discover products from your favourite stores, explore exciting collections, and enjoy a seamless shopping experience with Sellex Shopper.",
 
   icons: {
-    icon: "/icon-og.png",
+    icon: "/logo-mark.svg",
     apple: [
       {
         url: "/icons/apple-touch-icon.png",
