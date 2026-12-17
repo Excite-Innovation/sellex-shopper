@@ -38,7 +38,7 @@ const links = [
 const socialLinks = {
   facebook: "https://www.facebook.com/SellexCommerce",
   twitter: "https://x.com/SellexCommerce",
-  instagram: "https://www.instagram.com/SellexCommerce/",
+  instagram: "https://www.instagram.com/SellexCommerce",
   linkedin: "https://www.linkedin.com/company/SellexCommerce",
   threads: "https://www.threads.com/@sellexcommerce",
   snapchat: "https://www.snapchat.com/@sellexcommerce",
