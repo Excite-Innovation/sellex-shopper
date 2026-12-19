@@ -38,7 +38,7 @@ const links = [
 const socialLinks = {
   facebook: "https://www.facebook.com/SellexCommerce",
   twitter: "https://x.com/SellexCommerce",
-  instagram: "https://www.instagram.com/SellexCommerce",
+  instagram: "https://www.instagram.com/SellexCommerce/",
   linkedin: "https://www.linkedin.com/company/SellexCommerce",
   threads: "https://www.threads.com/@sellexcommerce",
   snapchat: "https://www.snapchat.com/@sellexcommerce",
@@ -131,7 +131,8 @@ export function Footer() {
 
       <div className="pt-4 border-t border-border text-muted-foreground">
         <p className="text-xs text-center">
-          © {getCurrentYear()} <strong>Sellex Commerce Ltd</strong> and
+          © <span suppressHydrationWarning>{getCurrentYear()}</span>{" "}
+          <strong>Sellex Commerce Ltd</strong> and
           <strong> Sellex Commerce Inc.</strong> All rights reserved. <strong>Sellex</strong>
           {" "}and <strong>Sellex Commerce</strong> are proprietary digital
           commerce ecosystems developed and operated by Sellex Commerce,
