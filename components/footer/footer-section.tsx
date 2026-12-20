@@ -132,16 +132,14 @@ export function Footer() {
       <div className="pt-4 border-t border-border text-muted-foreground">
         <p className="text-xs text-center">
           © <span suppressHydrationWarning>{getCurrentYear()}</span>{" "}
-          <strong>Sellex Commerce Ltd</strong> and
-          <strong> Sellex Commerce Inc.</strong> All rights reserved. <strong>Sellex</strong>
+          <strong>Sellex Commerce Ltd</strong>. All rights reserved. <strong>Sellex</strong>
           {" "}and <strong>Sellex Commerce</strong> are proprietary digital
-          commerce ecosystems developed and operated by Sellex Commerce,
-          comprising <strong>Sellex Shopper, Sellex Admin, Sellex Logistics</strong>,
-          and associated products, services, and digital experiences. The
-          ecosystem operates through Sellex Commerce Ltd (Kenya) and Sellex
-          Commerce Inc. (Delaware, USA). All intellectual property rights are
-          reserved. All third-party trademarks, service marks, and trade names
-          remain the property of their respective owners.
+          commerce ecosystems developed and operated by Sellex Commerce Ltd,
+          comprising Sellex Shopper, Sellex Admin, Sellex Logistics, and
+          associated products, services, and digital experiences. All
+          intellectual property rights are reserved. All third-party
+          trademarks, service marks, and trade names remain the property of
+          their respective owners.
         </p>
       </div>
     </div>

@@ -25,5 +25,9 @@ export const Default: Story = {
     await expect(
       canvas.getByRole("link", { name: "Sellex homepage" }),
     ).toHaveAttribute("href", "/");
+    await expect(canvas.getByText(/© \d{4} Sellex Commerce Ltd/)).toBeVisible();
+    await expect(
+      canvas.getByText(/Sellex Shopper, Sellex Admin, Sellex Logistics/),
+    ).toBeVisible();
   },
 };
