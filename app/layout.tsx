@@ -15,7 +15,7 @@ type RootLayoutProps = Readonly<{
 
 /* METADATA CONFIGURATION */
 export const metadata: Metadata = {
-  metadataBase: new URL("https://sellexbiz.vercel.app"),
+  metadataBase: new URL("https://sellexbiz.com"),
 
   alternates: {
     canonical: "/",
@@ -92,7 +92,7 @@ export default function RootLayout({ children }: RootLayoutProps) {
               "@context": "https://schema.org",
               "@type": "WebSite",
               name: "Sellex Shopper",
-              url: "https://sellexbiz.vercel.app",
+              url: "https://sellexbiz.com",
               description:
                 "Discover products from your favourite stores, explore exciting collections, and enjoy a seamless shopping experience with Sellex Shopper.",
             }),
